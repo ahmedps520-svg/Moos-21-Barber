@@ -8,41 +8,45 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>تجربة الحجز · حلاق موس ٢١</title>
-<meta name="theme-color" content="#1B1B1A">
-<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="../assets/img/favicon.svg?v=2" type="image/svg+xml">
 <link rel="preconnect" href="https://mamar.site" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Vazirmatn:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zain:wght@400;700;800;900&display=swap">
 <link rel="stylesheet" href="https://mamar.site/platform/ui/tokens.css">
 <link rel="stylesheet" href="https://mamar.site/platform/ui/kit.css">
 <link rel="stylesheet" href="https://mamar.site/book/book.css">
 <style>
-  /* the shop's type and square corners; its colours are in the theme below */
-  :root { background: #1B1B1A; --b-radius-pill: 0px; scrollbar-width: thin; scrollbar-color: #5A554A transparent; }
-  html[lang="ar"] { --b-font-d: "Vazirmatn", sans-serif; --b-font-b: "Vazirmatn", sans-serif; --b-display-weight: 800; }
-  html[lang="en"] { --b-font-d: "Barlow", sans-serif; --b-font-b: "Barlow", sans-serif; --b-display-weight: 700; --b-d-scale: .8; --b-lh-d: 1.15; }
+  /* the shop's type; its colours are in the theme below */
+  @font-face { font-family: "Moos 21"; src: url("../assets/fonts/digits-21.woff2") format("woff2"); unicode-range: U+0661-0662; size-adjust: 85%; font-display: block; }
+  html[lang] { --b-font-d: "Zain", sans-serif; --b-font-b: "Zain", sans-serif; --b-display-weight: 900; }
+  .bk-bar__name, .bk-welcome__name { font-family: "Moos 21", "Zain", sans-serif; }   /* only the name: other numbers must not mix two digit styles */
+  :root { background: #fff; scrollbar-width: thin; scrollbar-color: #C9DAE8 transparent; }
+  .bk-bar__name { max-width: none; }
   /* no prices yet: the shop has not published any */
   .b-choice__end, .bk-card--price, .bk-note--vat, .b-summary__label, .b-summary__total, .b-kv__row--total { display: none !important; }
   .b-summary__sub { font-size: 14px; color: var(--b-ink-2); }
   /* the page around the frame owns the language; a pretend booking must not land in a real calendar */
   .b-lang, .bk-actions { display: none !important; }
-  .fail { padding: 48px 24px; color: #EFE7D2; font: 500 17px/1.8 "Vazirmatn", "Barlow", sans-serif; text-align: center; }
-  .fail a { color: #FFC91F; }
+  .fail { padding: 48px 24px; color: #12224A; font: 400 19px/1.7 "Zain", sans-serif; text-align: center; }
+  .fail a { color: #C8102E; }
 </style>
 </head>
 <body>
 <div id="app"></div>
+<script src="../assets/js/branches.js?v=1"></script>
 <noscript><p class="fail">التجربة تحتاج تشغيل جافاسكربت في المتصفح.</p></noscript>
 <script type="module">
 const MAMAR = 'https://mamar.site';
 const host = parent.document.documentElement;              // the site around the frame (or this page, opened on its own)
 const want = () => (host.lang === 'en' ? 'en' : 'ar');
+const key = host.dataset.branch || 'shakireen', branch = MOOS.branches[key];   // the branch picked on the page
 
 const business = {
   slug: 'moos21-demo', is_demo: true, kind: 'salon', langs: ['ar', 'en'],   // no id: it would open a live connection to the server
-  name_ar: 'حلاق موس ٢١', name_en: 'Moos 21 Barber',
-  address_ar: 'شارع الشاكرين، حي الصفا', address_en: 'Al-Shakireen Street, Al Safa',
-  maps_url: 'https://www.google.com/maps/place/?q=place_id:ChIJ4UsWGdXRwxUR1yqrk2xDfiE',
-  look: 'custom', theme: { mode: 'dark', accent: '#FFC91F', bg: '#1B1B1A', ink: '#EFE7D2', radius: 0 },
+  name_ar: `موس ٢١، ${branch.name.ar}`, name_en: `Moos 21, ${branch.name.en}`,
+  address_ar: branch.address.ar, address_en: branch.address.en,
+  maps_url: branch.maps.place,
+  look: 'custom', theme: { mode: 'light', accent: '#C8102E', bg: '#FFFFFF', ink: '#12224A', radius: 14 },
 };
 // Durations are examples, in half hours.
 const services = [
@@ -51,9 +55,11 @@ const services = [
 ].map(([id, name_ar, name_en, duration_min]) => ({
   id, name_ar, name_en, duration_min, mode: 'staff', max_qty: 1, location: 'shop', price: { price: 0, discount: 0, fee: 0, total: 0 },
 }));
-// Real opening hours, in minutes after midnight: 1 PM to 4 AM, and Friday 2 PM to 2 AM. Same as shift() in ../assets/js/main.js.
-const hours = [0, 1, 2, 3, 4, 5, 6].map((weekday) => (weekday === 5
-  ? { weekday, open_min: 840, close_min: 1560 } : { weekday, open_min: 780, close_min: 1680 }));
+// The branch's real opening hours.
+const hours = [0, 1, 2, 3, 4, 5, 6].map((weekday) => {
+  const [open_min, close_min] = weekday === 5 ? branch.friday : branch.week;
+  return { weekday, open_min, close_min };
+});
 
 const WORDS = {
   ar: {
@@ -147,13 +153,14 @@ try {
   i18n.register(WORDS);
   await mountBooking({ slug: business.slug, lang: want() });
   new MutationObserver(() => i18n.setLang(want(), { persist: false })).observe(host, { attributes: true, attributeFilter: ['lang'] });
+  new MutationObserver(() => { if (host.dataset.branch !== key) location.reload(); }).observe(host, { attributes: true, attributeFilter: ['data-branch'] });
 } catch (e) {
   console.error(e);
   const p = document.createElement('p');
   p.className = 'fail';
   p.innerHTML = want() === 'en'
-    ? 'The demo did not load. <a href="https://wa.me/966594143236" target="_blank" rel="noopener">Message us on WhatsApp</a> instead.'
-    : 'التجربة ما اشتغلت. <a href="https://wa.me/966594143236" target="_blank" rel="noopener">كلمنا على الواتساب</a>.';
+    ? 'The demo did not load. <a href="../#contact" target="_parent">Contact the branch</a> instead.'
+    : 'التجربة ما اشتغلت. <a href="../#contact" target="_parent">تواصل مع الفرع</a>.';
   document.getElementById('app').replaceChildren(p);
 }
 </script>
