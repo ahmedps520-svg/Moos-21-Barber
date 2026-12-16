@@ -1,0 +1,161 @@
+<!doctype html>
+<!-- Booking demo, framed by ../index.html#book.
+     The screens are Mamar Booking's own, loaded from mamar.site. The server is replaced by answers() below,
+     so nothing a visitor types leaves the browser, and the demo works whether or not the booking server is up. -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>تجربة الحجز · حلاق موس ٢١</title>
+<meta name="theme-color" content="#1B1B1A">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://mamar.site" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Vazirmatn:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="https://mamar.site/platform/ui/tokens.css">
+<link rel="stylesheet" href="https://mamar.site/platform/ui/kit.css">
+<link rel="stylesheet" href="https://mamar.site/book/book.css">
+<style>
+  /* the shop's type and square corners; its colours are in the theme below */
+  :root { background: #1B1B1A; --b-radius-pill: 0px; scrollbar-width: thin; scrollbar-color: #5A554A transparent; }
+  html[lang="ar"] { --b-font-d: "Vazirmatn", sans-serif; --b-font-b: "Vazirmatn", sans-serif; --b-display-weight: 800; }
+  html[lang="en"] { --b-font-d: "Barlow", sans-serif; --b-font-b: "Barlow", sans-serif; --b-display-weight: 700; --b-d-scale: .8; --b-lh-d: 1.15; }
+  /* no prices yet: the shop has not published any */
+  .b-choice__end, .bk-card--price, .bk-note--vat, .b-summary__label, .b-summary__total, .b-kv__row--total { display: none !important; }
+  .b-summary__sub { font-size: 14px; color: var(--b-ink-2); }
+  /* the page around the frame owns the language; a pretend booking must not land in a real calendar */
+  .b-lang, .bk-actions { display: none !important; }
+  .fail { padding: 48px 24px; color: #EFE7D2; font: 500 17px/1.8 "Vazirmatn", "Barlow", sans-serif; text-align: center; }
+  .fail a { color: #FFC91F; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript><p class="fail">التجربة تحتاج تشغيل جافاسكربت في المتصفح.</p></noscript>
+<script type="module">
+const MAMAR = 'https://mamar.site';
+const host = parent.document.documentElement;              // the site around the frame (or this page, opened on its own)
+const want = () => (host.lang === 'en' ? 'en' : 'ar');
+
+const business = {
+  slug: 'moos21-demo', is_demo: true, kind: 'salon', langs: ['ar', 'en'],   // no id: it would open a live connection to the server
+  name_ar: 'حلاق موس ٢١', name_en: 'Moos 21 Barber',
+  address_ar: 'شارع الشاكرين، حي الصفا', address_en: 'Al-Shakireen Street, Al Safa',
+  maps_url: 'https://www.google.com/maps/place/?q=place_id:ChIJ4UsWGdXRwxUR1yqrk2xDfiE',
+  look: 'custom', theme: { mode: 'dark', accent: '#FFC91F', bg: '#1B1B1A', ink: '#EFE7D2', radius: 0 },
+};
+// Durations are examples, in half hours.
+const services = [
+  ['cut', 'قص الشعر', 'Haircut', 30], ['fade', 'التدريج', 'Fade', 30], ['beard', 'نحت الذقن', 'Beard shaping', 30],
+  ['color', 'الصبغة', 'Colouring', 60], ['curly', 'الكيرلي', 'Curly hair', 60], ['protein', 'البروتين', 'Protein treatment', 90],
+].map(([id, name_ar, name_en, duration_min]) => ({
+  id, name_ar, name_en, duration_min, mode: 'staff', max_qty: 1, location: 'shop', price: { price: 0, discount: 0, fee: 0, total: 0 },
+}));
+// Real opening hours, in minutes after midnight: 1 PM to 4 AM, and Friday 2 PM to 2 AM. Same as shift() in ../assets/js/main.js.
+const hours = [0, 1, 2, 3, 4, 5, 6].map((weekday) => (weekday === 5
+  ? { weekday, open_min: 840, close_min: 1560 } : { weekday, open_min: 780, close_min: 1680 }));
+
+const WORDS = {
+  ar: {
+    'bk.demo_booking': 'تجربة، ما ينحجز موعد حقيقي',
+    'bk.h.details': 'اكتب أي اسم ورقم للتجربة.',
+    'bk.phone_hint': 'مثل \u2066055 123 4567\u2069',
+    'bk.privacy': 'اللي تكتبه هنا ما يطلع من جهازك، ولا يوصل للمحل.',
+    'bk.h.review': 'هذي تجربة، ما ينحجز موعد حقيقي.',
+    'confirm_booking': 'أكّد (تجربة)',
+    'bk.done.eyebrow': 'انتهت التجربة',
+    'bk.done.title': 'كذا يطلع التأكيد للزبون',
+    'bk.done.text': 'في النسخة الفعلية يكون موعده في {biz}: {day}، الساعة {time}.',
+    'bk.done.saved': 'ما انحجز شي، ولا وصل للمحل شي.',
+    'bk.another': 'جرّب مرة ثانية',
+  },
+  en: {
+    'bk.demo_booking': 'Demo, no real appointment is made',
+    'bk.h.details': 'Any name and number will do for the demo.',
+    'bk.phone_hint': 'For example 055 123 4567',
+    'bk.privacy': 'What you type here stays on your device and never reaches the shop.',
+    'bk.h.review': 'This is a demo, no real appointment is made.',
+    'confirm_booking': 'Confirm (demo)',
+    'bk.done.eyebrow': 'End of the demo',
+    'bk.done.title': 'This is what the customer sees',
+    'bk.done.text': 'In the live version they would be booked at {biz}: {day}, {time}.',
+    'bk.done.saved': 'Nothing was booked and nothing was sent to the shop.',
+    'bk.another': 'Try again',
+  },
+};
+
+/** Stands in for the booking server: the same calls and answers as mamar/platform/contract.js. */
+function answers(F) {
+  const STEP = 30, AHEAD = 14;
+  const at = (day, m) => F.riyadhInstant(day).getTime() + m * 60000;
+  const mine = [];                                          // bookings made in this visit: [start, end]
+  const busy = (day, m) => (Number(day.slice(8)) * 7 + (m / STEP) * 5) % 11 < 4;   // a made-up but steady diary
+  function slots(id, day) {
+    const { duration_min: d } = services.find((s) => s.id === id);
+    const h = hours[F.riyadhParts(day).weekday], out = [];
+    for (let m = h.open_min; m + d <= h.close_min; m += STEP) {
+      const t = at(day, m), end = t + d * 60000;
+      if (t < Date.now() + 30 * 60000 || mine.some(([a, b]) => t < b && a < end)) continue;
+      let free = true;
+      for (let k = m; k < m + d; k += STEP) if (busy(day, k)) free = false;
+      if (free) out.push({ t: new Date(t).toISOString(), end: new Date(end).toISOString(), n: 1 });
+    }
+    return out;
+  }
+  let booking = null;
+  return {
+    pub_business: () => ({
+      business, services, hours, sections: [], categories: [], staff: [], offers: [],
+      flow: { notice_min: 30, horizon_days: AHEAD, hijri: true, payment: { mode: 'shop' }, customer: { email: 'off' } },
+    }),
+    pub_days({ service_id }) {
+      const today = F.riyadhDateISO(), days = [];
+      for (let i = -1; i <= AHEAD; i++) {                   // yesterday counts while its late-night times are still open
+        const day = F.addDaysISO(today, i), n = slots(service_id, day).length;
+        if (i >= 0 || n) days.push({ day, n, closed: false });
+      }
+      return { days };
+    },
+    pub_slots: ({ service_id, day }) => ({ day, slots: slots(service_id, day), price: services[0].price }),
+    pub_book({ service_id, start }) {
+      const s = services.find((x) => x.id === service_id), end = Date.parse(start) + s.duration_min * 60000;
+      mine.push([Date.parse(start), end]);
+      booking = {
+        booking_id: 'demo', id: 'demo', ref: 'DEMO', token: 'demo', status: 'confirmed', service_id, qty: 1, location: 'shop',
+        starts_at: start, ends_at: new Date(end).toISOString(), service_name_ar: s.name_ar, service_name_en: s.name_en,
+        discount_halalas: 0, fee_halalas: 0, total_halalas: 0, due_now_halalas: 0, paid_halalas: 0,
+      };
+      return booking;
+    },
+    pub_booking() {
+      try { localStorage.removeItem('mamar-bookings'); } catch { /* private mode */ }   // the real flow remembers bookings; a demo must not
+      return { booking, business, can_cancel: false, can_reschedule: false };
+    },
+  };
+}
+
+try {
+  const [F, i18n, { mountBooking }] = await Promise.all(
+    ['/platform/fmt.js', '/platform/i18n.js', '/book/book.js'].map((p) => import(MAMAR + p)));
+  const api = answers(F), realFetch = window.fetch;
+  window.fetch = async (url, init) => {
+    const call = /\/api\/rpc\/(\w+)$/.exec(String(url));
+    if (!call) return realFetch(url, init);
+    const fn = api[call[1]];
+    return new Response(JSON.stringify(fn ? fn(JSON.parse(init.body)) : { code: 'NOT_FOUND' }), { status: fn ? 200 : 404 });
+  };
+  i18n.register(WORDS);
+  await mountBooking({ slug: business.slug, lang: want() });
+  new MutationObserver(() => i18n.setLang(want(), { persist: false })).observe(host, { attributes: true, attributeFilter: ['lang'] });
+} catch (e) {
+  console.error(e);
+  const p = document.createElement('p');
+  p.className = 'fail';
+  p.innerHTML = want() === 'en'
+    ? 'The demo did not load. <a href="https://wa.me/966594143236" target="_blank" rel="noopener">Message us on WhatsApp</a> instead.'
+    : 'التجربة ما اشتغلت. <a href="https://wa.me/966594143236" target="_blank" rel="noopener">كلمنا على الواتساب</a>.';
+  document.getElementById('app').replaceChildren(p);
+}
+</script>
+</body>
+</html>

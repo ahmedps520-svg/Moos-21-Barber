@@ -140,6 +140,14 @@ html[dir="rtl"] .rate__big { text-align: right; }
 .words span { font: 700 19px/1 "Stardos Stencil", serif; }
 .rate .fine a { font-weight: 700; text-underline-offset: 4px; }
 
+/* booking demo */
+.book { background: var(--ink2); }
+.book__in { display: grid; grid-template-columns: 1fr 440px; gap: 56px; align-items: center; padding-block: 84px; }
+.book__n { margin: 18px 0 28px; max-width: 34em; color: var(--mut-ink); }
+.book__f { background: var(--y); color: var(--ink); padding: 0 10px 10px; clip-path: var(--notch); min-width: 0; }
+.book__tag { padding: 9px 12px; font-weight: 800; font-size: 16px; line-height: 1.5; text-align: center; }
+.book__f iframe { display: block; width: 100%; height: min(700px, 100svh - 150px); min-height: 480px; border: 0; background: var(--ink); }
+
 /* hours */
 .hours { padding-block: 92px 88px; }
 .week { display: grid; border-top: 1px solid var(--line-ink); margin-top: 12px; }
@@ -179,7 +187,8 @@ html[dir="rtl"] .rate__big { text-align: right; }
   .head { position: sticky; top: 66px; z-index: 2; background: var(--y); border-bottom: 1.5px solid var(--ink); margin: 14px 0 22px; padding-top: 10px; }   /* the drawing stays in view while you pick */
   .head canvas { width: auto; height: min(270px, 34svh); }
   .sw { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
-  .rate__in, .find__in { grid-template-columns: 1fr; gap: 40px; padding-block: 64px; }
+  .rate__in, .find__in, .book__in { grid-template-columns: 1fr; gap: 40px; padding-block: 64px; }
+  .book__f { width: 100%; max-width: 480px; justify-self: center; }
   .serv, .hours { padding-block: 66px; }
 }
 @media (max-width: 640px) {
@@ -194,6 +203,7 @@ html[dir="rtl"] .rate__big { text-align: right; }
   .week li { grid-template-columns: 1fr auto; gap: 6px 12px; padding-block: 12px; }
   .week .bar { grid-column: 1 / -1; grid-row: 2; }
   .seg span { padding-inline: 10px; }
+  .book__f iframe { height: min(660px, 100svh - 200px); }
   .dock { position: fixed; inset: auto 0 0; z-index: 50; display: grid; grid-template-columns: 1.3fr 1fr 1fr; background: var(--ink); border-top: 2px solid var(--y); box-shadow: 0 -2px 0 var(--ink); padding-bottom: env(safe-area-inset-bottom); }
   .dock a { display: grid; place-items: center; min-height: 56px; text-decoration: none; font-weight: 700; }
   .dock a:focus-visible { outline-offset: -5px; }
