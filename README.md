@@ -8,4 +8,4 @@ Arabic-first website with an English toggle. Plain HTML, CSS and JavaScript, no 
 
 A preview prepared by [Mamar](https://mamar.site). Not yet the shop's official site.
 
-Live preview: https://ahmedps520-svg.github.io/Moos-21-Barber/
+Live preview: https://projects.mamar.site/Moos-21-Barber/
