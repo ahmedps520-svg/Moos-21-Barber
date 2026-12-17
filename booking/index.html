@@ -31,17 +31,19 @@
 </head>
 <body>
 <div id="app"></div>
+<script src="../assets/js/branches.js?v=2"></script>
 <noscript><p class="fail">التجربة تحتاج تشغيل جافاسكربت في المتصفح.</p></noscript>
 <script type="module">
 const MAMAR = 'https://mamar.site';
 const host = parent.document.documentElement;              // the site around the frame (or this page, opened on its own)
 const want = () => (host.lang === 'en' ? 'en' : 'ar');
+const key = MOOS.branches[host.dataset.branch] ? host.dataset.branch : 'shakireen', branch = MOOS.branches[key];   // the branch picked on the page
 
 const business = {
   slug: 'moos21-demo', is_demo: true, kind: 'salon', langs: ['ar', 'en'],   // no id: it would open a live connection to the server
-  name_ar: 'حلاق موس ٢١', name_en: 'Moos 21 Barber',
-  address_ar: 'شارع الشاكرين، حي الصفا', address_en: 'Al-Shakireen Street, Al Safa',
-  maps_url: 'https://www.google.com/maps/place/?q=place_id:ChIJ4UsWGdXRwxUR1yqrk2xDfiE',
+  name_ar: `موس ٢١، ${branch.name.ar}`, name_en: `Moos 21, ${branch.name.en}`,
+  address_ar: branch.address.ar, address_en: branch.address.en,
+  maps_url: branch.maps.place,
   look: 'custom', theme: { mode: 'dark', accent: '#FFC91F', bg: '#1B1B1A', ink: '#EFE7D2', radius: 0 },
 };
 // Durations are examples, in half hours.
@@ -51,9 +53,11 @@ const services = [
 ].map(([id, name_ar, name_en, duration_min]) => ({
   id, name_ar, name_en, duration_min, mode: 'staff', max_qty: 1, location: 'shop', price: { price: 0, discount: 0, fee: 0, total: 0 },
 }));
-// Real opening hours, in minutes after midnight: 1 PM to 4 AM, and Friday 2 PM to 2 AM. Same as shift() in ../assets/js/main.js.
-const hours = [0, 1, 2, 3, 4, 5, 6].map((weekday) => (weekday === 5
-  ? { weekday, open_min: 840, close_min: 1560 } : { weekday, open_min: 780, close_min: 1680 }));
+// The branch's real opening hours, from ../assets/js/branches.js.
+const hours = [0, 1, 2, 3, 4, 5, 6].map((weekday) => {
+  const [open_min, close_min] = weekday === 5 ? branch.friday : branch.week;
+  return { weekday, open_min, close_min };
+});
 
 const WORDS = {
   ar: {
@@ -147,13 +151,14 @@ try {
   i18n.register(WORDS);
   await mountBooking({ slug: business.slug, lang: want() });
   new MutationObserver(() => i18n.setLang(want(), { persist: false })).observe(host, { attributes: true, attributeFilter: ['lang'] });
+  new MutationObserver(() => { if (host.dataset.branch !== key) location.reload(); }).observe(host, { attributes: true, attributeFilter: ['data-branch'] });
 } catch (e) {
   console.error(e);
   const p = document.createElement('p');
   p.className = 'fail';
   p.innerHTML = want() === 'en'
-    ? 'The demo did not load. <a href="https://wa.me/966594143236" target="_blank" rel="noopener">Message us on WhatsApp</a> instead.'
-    : 'التجربة ما اشتغلت. <a href="https://wa.me/966594143236" target="_blank" rel="noopener">كلمنا على الواتساب</a>.';
+    ? 'The demo did not load. <a href="../#contact" target="_parent">Contact the branch</a> instead.'
+    : 'التجربة ما اشتغلت. <a href="../#contact" target="_parent">تواصل مع الفرع</a>.';
   document.getElementById('app').replaceChildren(p);
 }
 </script>

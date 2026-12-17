@@ -1,39 +1,53 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-branch="shakireen">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>حلاق موس ٢١ | حلاق رجالي في الصفا، شارع الشاكرين، جدة</title>
-<meta name="description" content="حلاق رجالي في الصفا، شارع الشاكرين بجدة. تدريج ونحت شعر وذقن حسب طلبك، وصبغة وكيرلي وبروتين. مفتوح لين 4 الفجر. واتساب 0594143236.">
+<title>حلاق موس ٢١ | حلاق رجالي في جدة، فرع الشاكرين وفرع الفيحاء</title>
+<meta name="description" content="حلاق رجالي في جدة بفرعين، الشاكرين والفيحاء. تدريج ونحت شعر وذقن حسب طلبك، وصبغة وكيرلي وبروتين. مفتوح لين 4 الفجر.">
 <meta name="theme-color" content="#1B1B1A">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_SA">
-<meta property="og:title" content="حلاق موس ٢١ · فرع الشاكرين، جدة">
-<meta property="og:description" content="تدريج ونحت شعر وذقن حسب طلبك. مفتوح لين 4 الفجر.">
+<meta property="og:title" content="حلاق موس ٢١ · جدة">
+<meta property="og:description" content="تدريج ونحت شعر وذقن حسب طلبك. فرع الشاكرين وفرع الفيحاء، مفتوح لين 4 الفجر.">
 <meta property="og:image" content="https://projects.mamar.site/Moos-21-Barber/assets/img/og.jpg">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Jomhuria&family=Stardos+Stencil:wght@700&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=2">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="assets/css/style.css?v=4">
+<script>
+  // the branch picked last time, before the first paint, so the price line does not flicker
+  (function (h) { try { if (localStorage.getItem('moos21-branch') === 'fayha') h.dataset.branch = 'fayha'; } catch (e) {} h.classList.add('js'); })(document.documentElement);
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "HairSalon",
-  "name": "حلاق موس ٢١",
-  "alternateName": ["Moos 21 Barber", "Razor 21"],
-  "description": "حلاق رجالي في الصفا، شارع الشاكرين. تدريج ونحت شعر وذقن حسب طلبك.",
-  "telephone": "+966594143236",
-  "priceRange": "SAR 20-50",
-  "address": { "@type": "PostalAddress", "streetAddress": "3854 الشاكرين، حي الصفا", "addressLocality": "جدة", "postalCode": "23454", "addressCountry": "SA" },
-  "geo": { "@type": "GeoCoordinates", "latitude": 21.574836, "longitude": 39.2164841 },
-  "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"], "opens": "13:00", "closes": "04:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "14:00", "closes": "02:00" }
-  ],
-  "sameAs": ["https://www.instagram.com/razor21.sa/"]
+  "@graph": [
+    {
+      "@type": "HairSalon", "name": "حلاق موس ٢١، فرع الشاكرين", "alternateName": ["Moos 21 Barber", "Razor 21"],
+      "telephone": "+966594143236", "priceRange": "SAR 20-50",
+      "address": { "@type": "PostalAddress", "streetAddress": "3854 شارع الشاكرين، حي الصفا", "addressLocality": "جدة", "postalCode": "23454", "addressCountry": "SA" },
+      "geo": { "@type": "GeoCoordinates", "latitude": 21.574836, "longitude": 39.2164841 },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"], "opens": "13:00", "closes": "04:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "14:00", "closes": "02:00" }
+      ],
+      "sameAs": ["https://www.instagram.com/razor21.sa/"]
+    },
+    {
+      "@type": "HairSalon", "name": "حلاق موس ٢١، فرع الفيحاء", "alternateName": ["Moos 21 Barber, Al-Fayha"],
+      "telephone": "+966534385766",
+      "address": { "@type": "PostalAddress", "streetAddress": "4122 شارع زينب بنت أبي سلمة، حي الفيحاء", "addressLocality": "جدة", "postalCode": "22246", "addressCountry": "SA" },
+      "geo": { "@type": "GeoCoordinates", "latitude": 21.4849164, "longitude": 39.2230109 },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"], "opens": "13:00", "closes": "04:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "14:00", "closes": "02:00" }
+      ],
+      "sameAs": ["https://www.instagram.com/razor21.sa/"]
+    }
+  ]
 }
 </script>
 </head>
@@ -61,10 +75,10 @@
       <a href="#services" data-en="Services">الخدمات</a>
       <a href="#book" data-en="Try booking">جرّب الحجز</a>
       <a href="#hours" data-en="Hours">الأوقات</a>
-      <a href="#find" data-en="Location">الموقع</a>
+      <a href="#contact" data-en="Branches">الفروع</a>
     </nav>
     <button class="lang" id="lang" type="button" aria-label="Switch to English" data-en-aria="التبديل إلى العربية"><span id="langTx">EN</span></button>
-    <a class="btn btn--y btn--sm top__wa" href="https://wa.me/966594143236" target="_blank" rel="noopener" data-en="WhatsApp">واتساب</a>
+    <a class="btn btn--y btn--sm" href="#build" data-en="Book">احجز</a>
   </div>
 </header>
 
@@ -73,15 +87,20 @@
   <section class="hero">
     <div class="wrap hero__in">
       <div class="hero__tx">
-        <p class="eyebrow"><span data-en="Men’s barber in Al Safa · Al-Shakireen Street">حلاق رجالي في الصفا · شارع الشاكرين</span></p>
+        <div class="pickb" role="group" aria-label="اختر الفرع" data-en-aria="Choose a branch">
+          <span class="pickb__l" data-en="Branch">الفرع</span>
+          <button type="button" data-pick="shakireen" aria-pressed="true" data-en="Al-Shakireen">الشاكرين</button>
+          <button type="button" data-pick="fayha" aria-pressed="false" data-en="Al-Fayha">الفيحاء</button>
+        </div>
         <h1 class="disp hero__h">
-          <span class="cut" data-en="Fades, hair">تدريج ونحت</span>
-          <span class="cut" data-en="and beard,">شعر وذقن</span>
-          <span class="cut cut--y" data-en="cut your way.">حسب طلبك.</span>
+          <span class="ln" data-en="Fades, hair">تدريج ونحت</span>
+          <span class="ln" data-en="and beard,">شعر وذقن</span>
+          <span class="ln ln--y" data-en="cut your way.">حسب طلبك.</span>
         </h1>
+        <p class="hero__sub"><span data-en="Men’s barber in Jeddah.">حلاق رجالي في جدة.</span> <span data-b="area">حي الصفا، شارع الشاكرين</span></p>
         <div class="hero__cta">
           <a class="btn btn--y" href="#build" data-en="Describe your cut">فصّل قصّتك</a>
-          <a class="btn btn--o" href="https://www.google.com/maps/dir/?api=1&destination=21.574836,39.2164841&destination_place_id=ChIJ4UsWGdXRwxUR1yqrk2xDfiE" target="_blank" rel="noopener" data-en="Get directions">الاتجاهات</a>
+          <a class="btn btn--o" href="https://www.google.com/maps/dir/?api=1&destination=21.574836,39.2164841&destination_place_id=ChIJ4UsWGdXRwxUR1yqrk2xDfiE" data-bl="dir" target="_blank" rel="noopener" data-en="Get directions">الاتجاهات</a>
         </div>
         <p class="status" id="status" role="status"><i aria-hidden="true"></i><span id="statusTx" data-en="Open until 4 AM, Saturday to Thursday">مفتوح لين 4 الفجر، السبت إلى الخميس</span></p>
       </div>
@@ -103,68 +122,85 @@
       </div>
     </div>
     <ul class="wrap facts">
-      <li><b>4.6</b><span data-en="on Google, from 1,129 reviews">على قوقل من 1,129 مراجعة</span></li>
-      <li><b dir="ltr">20–50</b><span data-en="SAR per person, per Google Maps">ر.س للشخص حسب خرائط قوقل</span></li>
+      <li><b data-b="score">4.6</b><span><span data-en="on Google, from">على قوقل من</span> <span data-b="count">1,129</span> <span data-en="reviews">مراجعة</span></span></li>
+      <li data-has="price"><b dir="ltr" data-b="price">20–50</b><span data-en="SAR per person, per Google Maps">ر.س للشخص حسب خرائط قوقل</span></li>
       <li><b data-en="4 AM">4 ص</b><span data-en="closing time, 2 AM on Fridays">وقت الإغلاق، والجمعة 2 ص</span></li>
     </ul>
   </section>
 
+  <div class="tape-w" aria-hidden="true"><div class="tape"><div class="tape__in" id="tape"></div></div></div>
+
   <section class="build" id="build">
-    <div class="wrap build__in">
-      <div class="build__head">
-        <h2 class="disp"><span class="cut" data-en="Describe it.">فصّلها</span> <span class="cut" data-en="We cut it.">على كيفك.</span></h2>
-        <p class="lead" data-en="Pick the fade, the length and the beard. The drawing changes as you choose, then you send us the request on WhatsApp.">اختر التدريج والطول والذقن، والرسمة تتغيّر معك. بعدها أرسل طلبك لنا على الواتساب.</p>
+    <div class="wrap">
+      <div class="sec-h">
+        <p class="kick"><b>01</b> <span data-en="Your cut">قصّتك</span></p>
+        <h2 class="disp" data-en="Describe it. We cut it.">فصّلها على كيفك.</h2>
+        <p class="lead" data-en="Pick the fade, the length and the beard, and watch the drawing change. Then send the request to your branch on WhatsApp.">اختر التدريج والطول والذقن، وشوف الرسمة تتغيّر قدامك. بعدها أرسل الطلب لفرعك على الواتساب.</p>
       </div>
-      <div class="head" aria-hidden="true"><canvas id="head" width="440" height="540"></canvas></div>
-      <form class="pick" id="pick">
-        <fieldset><legend data-en="Fade">التدريج</legend>
-          <div class="seg">
-            <label><input type="radio" name="fade" value="none"><span data-en="None">بدون</span></label>
-            <label><input type="radio" name="fade" value="low"><span data-en="Low">واطي</span></label>
-            <label><input type="radio" name="fade" value="mid" checked><span data-en="Mid">وسط</span></label>
-            <label><input type="radio" name="fade" value="high"><span data-en="High">عالي</span></label>
+      <div class="build__in">
+        <div class="stage">
+          <div class="stage__art">
+            <canvas id="head" width="440" height="540" role="img" aria-label="رسمة القصة اللي اخترتها" data-en-aria="Drawing of the cut you picked"></canvas>
+            <span class="stage__tag" id="fadeTag"></span>
           </div>
-        </fieldset>
-        <fieldset><legend data-en="On top">الشعر من فوق</legend>
-          <div class="seg">
-            <label><input type="radio" name="top" value="short"><span data-en="Short">قصير</span></label>
-            <label><input type="radio" name="top" value="medium" checked><span data-en="Medium">وسط</span></label>
-            <label><input type="radio" name="top" value="long"><span data-en="Long">طويل</span></label>
-          </div>
-        </fieldset>
-        <fieldset><legend data-en="Beard">الذقن</legend>
-          <div class="seg">
-            <label><input type="radio" name="beard" value="none"><span data-en="Leave it out">بدون ذقن</span></label>
-            <label><input type="radio" name="beard" value="line" checked><span data-en="Lined up">تحديد</span></label>
-            <label><input type="radio" name="beard" value="full"><span data-en="Full, shaped">كامل ومنحوت</span></label>
-          </div>
-        </fieldset>
-        <fieldset><legend data-en="Add">إضافات</legend>
-          <div class="seg">
-            <label><input type="checkbox" name="color"><span data-en="Colour">صبغة</span></label>
-            <label><input type="checkbox" name="curly"><span data-en="Curly">كيرلي</span></label>
-            <label><input type="checkbox" name="protein"><span data-en="Protein">بروتين</span></label>
-          </div>
-        </fieldset>
-        <div class="pick__out">
-          <p class="msg" id="msg" aria-live="polite"></p>
-          <a class="btn btn--y btn--w" id="send" href="https://wa.me/966594143236" target="_blank" rel="noopener" data-en="Send it on WhatsApp">أرسل الطلب واتساب</a>
-          <p class="fine" data-en="You can edit the message before sending. It is a request, not a confirmed booking.">تقدر تعدّل الرسالة قبل الإرسال. هذا طلب، وليس حجزاً مؤكداً.</p>
         </div>
-      </form>
+        <form class="pick" id="pick">
+          <fieldset><legend data-en="Fade">التدريج</legend>
+            <div class="seg">
+              <label><input type="radio" name="fade" value="none"><span data-en="None">بدون</span></label>
+              <label><input type="radio" name="fade" value="low"><span data-en="Low">واطي</span></label>
+              <label><input type="radio" name="fade" value="mid" checked><span data-en="Mid">وسط</span></label>
+              <label><input type="radio" name="fade" value="high"><span data-en="High">عالي</span></label>
+            </div>
+          </fieldset>
+          <fieldset><legend data-en="On top">الشعر من فوق</legend>
+            <div class="seg">
+              <label><input type="radio" name="top" value="short"><span data-en="Short">قصير</span></label>
+              <label><input type="radio" name="top" value="medium" checked><span data-en="Medium">وسط</span></label>
+              <label><input type="radio" name="top" value="long"><span data-en="Long">طويل</span></label>
+            </div>
+          </fieldset>
+          <fieldset><legend data-en="Beard">الذقن</legend>
+            <div class="seg">
+              <label><input type="radio" name="beard" value="none"><span data-en="No beard">بدون</span></label>
+              <label><input type="radio" name="beard" value="line" checked><span data-en="Lined up">تحديد</span></label>
+              <label><input type="radio" name="beard" value="full"><span data-en="Full, shaped">كامل ومنحوت</span></label>
+            </div>
+          </fieldset>
+          <fieldset><legend data-en="Add">إضافات</legend>
+            <div class="seg">
+              <label><input type="checkbox" name="color"><span data-en="Colour">صبغة</span></label>
+              <label><input type="checkbox" name="curly"><span data-en="Curly">كيرلي</span></label>
+              <label><input type="checkbox" name="protein"><span data-en="Protein">بروتين</span></label>
+            </div>
+          </fieldset>
+          <div class="pick__out">
+            <p class="pick__to"><span data-en="Your message to the branch in">رسالتك لفرع</span> <b data-b="name">الشاكرين</b></p>
+            <p class="msg" id="msg" aria-live="polite"></p>
+            <a class="btn btn--y btn--w" id="send" href="https://wa.me/966594143236" target="_blank" rel="noopener" data-en="Send it on WhatsApp">أرسل الطلب على الواتساب</a>
+            <p class="fine" data-en="You can edit the message before sending. It is a request, not a confirmed booking.">تقدر تعدّل الرسالة قبل الإرسال. هذا طلب، وليس حجزاً مؤكداً.</p>
+          </div>
+        </form>
+      </div>
     </div>
   </section>
 
   <section class="serv" id="services">
     <div class="wrap">
-      <h2 class="disp"><span class="cut cut--y" data-en="What we do">خدماتنا</span></h2>
-      <ul class="sw">
-        <li><canvas data-hair="cut" aria-hidden="true"></canvas><h3 data-en="Haircuts">قص الشعر</h3><p data-en="Tell us the length and the shape you want.">قل لنا الطول والشكل اللي تبيه.</p></li>
-        <li><canvas data-hair="fade" aria-hidden="true"></canvas><h3 data-en="Fades">التدريج</h3><p data-en="Low, mid or high, blended up from the skin.">واطي أو وسط أو عالي، من الجلد لفوق.</p></li>
-        <li><canvas data-hair="beard" aria-hidden="true"></canvas><h3 data-en="Beard shaping">نحت الذقن</h3><p data-en="A clean line on the cheek and the neck.">خط نظيف على الخد والرقبة.</p></li>
-        <li><canvas data-hair="color" aria-hidden="true"></canvas><h3 data-en="Colouring">الصبغة</h3><p data-en="Hair colour in the shade you choose.">صبغة شعر باللون اللي تختاره.</p></li>
-        <li><canvas data-hair="curly" aria-hidden="true"></canvas><h3 data-en="Curly hair">الكيرلي</h3><p data-en="Curl styling and care.">خدمات الكيرلي والعناية به.</p></li>
-        <li><canvas data-hair="protein" aria-hidden="true"></canvas><h3 data-en="Protein">البروتين</h3><p data-en="Protein treatment for the hair.">معالجة الشعر بالبروتين.</p></li>
+      <div class="sec-h sec-h--row">
+        <div>
+          <p class="kick"><b>02</b> <span data-en="Services">الخدمات</span></p>
+          <h2 class="disp" data-en="What we do">خدماتنا</h2>
+        </div>
+        <p class="lead" data-en="The same list at both branches. Prices are set at the shop.">نفس الخدمات في الفرعين. الأسعار تتحدد في المحل.</p>
+      </div>
+      <ul class="cards">
+        <li class="card rv"><figure><img src="assets/img/s-cut.jpg" alt="" width="800" height="600" loading="lazy"></figure><b class="card__n">01</b><h3 data-en="Haircuts">قص الشعر</h3><p data-en="Tell us the length and the shape you want.">قل لنا الطول والشكل اللي تبيه.</p></li>
+        <li class="card rv"><figure><img src="assets/img/s-fade.jpg" alt="" width="800" height="600" loading="lazy"></figure><b class="card__n">02</b><h3 data-en="Fades">التدريج</h3><p data-en="Low, mid or high, blended up from the skin.">واطي أو وسط أو عالي، من الجلد لفوق.</p></li>
+        <li class="card rv"><figure><img src="assets/img/s-beard.jpg" alt="" width="800" height="600" loading="lazy"></figure><b class="card__n">03</b><h3 data-en="Beard shaping">نحت الذقن</h3><p data-en="A clean line on the cheek and the neck.">خط نظيف على الخد والرقبة.</p></li>
+        <li class="card rv"><figure><img src="assets/img/s-color.jpg" alt="" width="800" height="600" loading="lazy"></figure><b class="card__n">04</b><h3 data-en="Colouring">الصبغة</h3><p data-en="Hair colour in the shade you choose.">صبغة شعر باللون اللي تختاره.</p></li>
+        <li class="card rv"><figure><img src="assets/img/s-curly.jpg" alt="" width="800" height="600" loading="lazy"></figure><b class="card__n">05</b><h3 data-en="Curly hair">الكيرلي</h3><p data-en="Curl styling and care.">خدمات الكيرلي والعناية به.</p></li>
+        <li class="card rv"><figure><img src="assets/img/s-protein.jpg" alt="" width="800" height="600" loading="lazy"></figure><b class="card__n">06</b><h3 data-en="Protein">البروتين</h3><p data-en="Protein treatment for the hair.">معالجة الشعر بالبروتين.</p></li>
       </ul>
       <p class="serv__n" data-en="See finished cuts on Instagram: <a href='https://www.instagram.com/razor21.sa/' target='_blank' rel='noopener' dir='ltr'>@razor21.sa</a>">شوف قصّات الزباين على انستقرام: <a href="https://www.instagram.com/razor21.sa/" target="_blank" rel="noopener" dir="ltr">@razor21.sa</a></p>
     </div>
@@ -172,78 +208,98 @@
 
   <section class="rate">
     <div class="wrap rate__in">
-      <div class="rate__n">
-        <p class="rate__big" dir="ltr">4.6</p>
-        <p class="lead" data-en="981 of our 1,129 Google ratings are five stars.">981 تقييم من أصل 1,129 على قوقل بخمس نجوم.</p>
+      <div class="rate__n rv">
+        <p class="kick kick--ink"><b>03</b> <span data-en="Google rating">تقييم قوقل</span> · <span data-b="name">الشاكرين</span></p>
+        <p class="rate__big" dir="ltr" data-b="score">4.6</p>
+        <div class="rate__bar" aria-hidden="true"><i id="share" style="width:86.9%"></i></div>
+        <p class="rate__s"><span data-b="five">981</span> <span data-en="of">من أصل</span> <span data-b="count">1,129</span> <span data-en="ratings are five stars.">تقييم بخمس نجوم.</span></p>
       </div>
-      <div class="rate__w">
+      <div class="rate__w rv">
         <h2 class="rate__h" data-en="Words that keep coming up in the reviews">كلمات تتكرر في المراجعات</h2>
-        <ul class="words">
-          <li style="--s:1"><b data-en="Artist">فنان</b><span>107</span></li>
-          <li style="--s:.56"><b data-en="Creative">مبدع</b><span>20</span></li>
-          <li style="--s:.5"><b data-en="Painter">رسام</b><span>17</span></li>
-          <li style="--s:.44"><b data-en="Legend">أسطورة</b><span>14</span></li>
+        <ul class="words" id="words">
+          <li style="--s2:1"><b>فنان</b><span>107</span></li>
+          <li style="--s2:.56"><b>مبدع</b><span>20</span></li>
+          <li style="--s2:.5"><b>رسام</b><span>17</span></li>
+          <li style="--s2:.44"><b>أسطورة</b><span>14</span></li>
         </ul>
-        <p class="fine" data-en="Counts from Google Maps, December 2026. <a href='https://www.google.com/maps/place/?q=place_id:ChIJ4UsWGdXRwxUR1yqrk2xDfiE' target='_blank' rel='noopener'>Read the reviews</a>">الأعداد من خرائط قوقل، ديسمبر 2026. <a href="https://www.google.com/maps/place/?q=place_id:ChIJ4UsWGdXRwxUR1yqrk2xDfiE" target="_blank" rel="noopener">اقرأ المراجعات</a></p>
+        <p class="fine"><span data-en="Counts from Google Maps, December 2026.">الأعداد من خرائط قوقل، ديسمبر 2026.</span> <a href="https://www.google.com/maps/place/?q=place_id:ChIJ4UsWGdXRwxUR1yqrk2xDfiE" data-bl="place" target="_blank" rel="noopener" data-en="Read the reviews">اقرأ المراجعات</a></p>
       </div>
     </div>
   </section>
 
   <section class="book" id="book">
     <div class="wrap book__in">
-      <div class="book__tx">
-        <h2 class="disp"><span class="cut cut--y" data-en="Try the">جرّب</span> <span class="cut" data-en="booking.">الحجز.</span></h2>
+      <div class="book__tx rv">
+        <p class="kick"><b>04</b> <span data-en="Booking">الحجز</span></p>
+        <h2 class="disp" data-en="Try the booking.">جرّب الحجز.</h2>
         <p class="lead" data-en="This is how booking from the site could work: pick a service, a day and a time, and the confirmation shows up right away.">كذا ممكن يكون الحجز من الموقع: اختر الخدمة واليوم والوقت، ويطلع لك التأكيد على طول.</p>
         <p class="book__n" data-en="It is a demo, so no appointment is made and nothing reaches the shop. Free times and durations are examples, and prices are added once the shop sets them.">هذي تجربة، ما ينحجز فيها موعد ولا يوصل للمحل شي. الأوقات الفاضية والمدد أمثلة، والأسعار تنضاف بعد ما يحددها المحل.</p>
-        <a class="btn btn--o" href="https://wa.me/966594143236" target="_blank" rel="noopener" data-en="For a real visit, WhatsApp us">لموعد حقيقي، كلمنا واتساب</a>
+        <a class="more" href="#build" data-en="Want a real visit now? Send your request ↑">تبي موعد حقيقي الحين؟ أرسل طلبك ↑</a>
       </div>
-      <div class="book__f">
-        <p class="book__tag" data-en="Demo, not a real booking">تجربة، مو حجز حقيقي</p>
-        <iframe src="booking/" loading="lazy" title="تجربة الحجز" data-en-title="Booking demo"></iframe>
+      <div class="book__f rv">
+        <p class="book__tag"><span data-en="Demo, not a real booking">تجربة، مو حجز حقيقي</span></p>
+        <div class="book__win">
+          <iframe id="demo" data-src="booking/" title="تجربة الحجز" data-en-title="Booking demo"></iframe>
+          <p class="book__wait" id="demoWait"><svg viewBox="0 0 430 220" aria-hidden="true"><use href="#bladeBody" fill="#FFC91F"/><use href="#bladeSlot" fill="#1B1B1A"/></svg><span data-en="Loading the demo…">نجهّز التجربة…</span></p>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="hours" id="hours">
     <div class="wrap">
-      <h2 class="disp"><span class="cut" data-en="Open late,">سهرانين</span> <span class="cut cut--y" data-en="until 4 AM.">لين 4 الفجر.</span></h2>
-      <ul class="week" id="week"></ul>
+      <div class="sec-h sec-h--row">
+        <div>
+          <p class="kick"><b>05</b> <span data-en="Hours">الأوقات</span></p>
+          <h2 class="disp" data-en="Open late, until 4 AM.">سهرانين لين 4 الفجر.</h2>
+        </div>
+        <p class="lead" data-en="The same hours at both branches, Jeddah time.">نفس الأوقات في الفرعين، بتوقيت جدة.</p>
+      </div>
+      <div class="week rv">
+        <ol class="week__axis" aria-hidden="true" id="axis"></ol>
+        <ul class="week__days" id="week"></ul>
+      </div>
       <noscript><p class="lead">السبت إلى الخميس 1 م إلى 4 ص، والجمعة 2 م إلى 2 ص.</p></noscript>
     </div>
   </section>
 
-  <section class="find" id="find">
+  <section class="find" id="contact">
     <div class="wrap find__in">
       <div class="find__tx">
-        <h2 class="disp"><span class="cut" data-en="Al-Shakireen">فرع الشاكرين</span></h2>
-        <p class="addr" data-en="3854 Al-Shakireen Street, Al Safa, Jeddah 23454">3854 شارع الشاكرين، حي الصفا، جدة 23454</p>
+        <p class="kick kick--ink"><b>06</b> <span data-en="Branches">الفروع</span></p>
+        <h2 class="disp" data-en="Come see us.">تعال زورنا.</h2>
+        <div class="tabs" role="group" aria-label="اختر الفرع" data-en-aria="Choose a branch">
+          <button type="button" data-pick="shakireen" aria-pressed="true"><b data-en="Al-Shakireen">الشاكرين</b><span data-en="Al Safa">حي الصفا</span></button>
+          <button type="button" data-pick="fayha" aria-pressed="false"><b data-en="Al-Fayha">الفيحاء</b><span data-en="Al-Fayha">حي الفيحاء</span></button>
+        </div>
+        <p class="addr" data-b="address">3854 شارع الشاكرين، حي الصفا، جدة 23454</p>
         <ul class="ways">
-          <li><a href="https://www.google.com/maps/dir/?api=1&destination=21.574836,39.2164841&destination_place_id=ChIJ4UsWGdXRwxUR1yqrk2xDfiE" target="_blank" rel="noopener"><b data-en="Directions">الاتجاهات</b><span data-en="Google Maps">خرائط قوقل</span></a></li>
+          <li><a href="https://www.google.com/maps/dir/?api=1&destination=21.574836,39.2164841&destination_place_id=ChIJ4UsWGdXRwxUR1yqrk2xDfiE" data-bl="dir" target="_blank" rel="noopener"><b data-en="Directions">الاتجاهات</b><span data-en="Google Maps">خرائط قوقل</span></a></li>
+          <li><a href="tel:+966594143236" data-bl="tel"><b data-en="Call the branch">اتصل بالفرع</b><span dir="ltr" data-b="phone">059 414 3236</span></a></li>
           <li><a href="https://wa.me/966594143236" target="_blank" rel="noopener"><b data-en="WhatsApp">واتساب</b><span dir="ltr">059 414 3236</span></a></li>
-          <li><a href="tel:+966594143236"><b data-en="Call">اتصال</b><span dir="ltr">059 414 3236</span></a></li>
           <li><a href="https://www.instagram.com/razor21.sa/" target="_blank" rel="noopener"><b data-en="Instagram">انستقرام</b><span dir="ltr">@razor21.sa</span></a></li>
         </ul>
       </div>
-      <div class="map"><iframe title="موقع حلاق موس ٢١ على الخريطة" data-en-title="Moos 21 Barber on the map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%D8%AD%D9%84%D8%A7%D9%82+%D9%85%D9%88%D8%B3+%D9%A2%D9%A1+%D8%A7%D9%84%D8%B4%D8%A7%D9%83%D8%B1%D9%8A%D9%86+%D8%AC%D8%AF%D8%A9&z=16&hl=ar&output=embed"></iframe></div>
+      <a class="map" href="https://www.google.com/maps/dir/?api=1&destination=21.574836,39.2164841&destination_place_id=ChIJ4UsWGdXRwxUR1yqrk2xDfiE" data-bl="dir" target="_blank" rel="noopener" aria-label="افتح الاتجاهات في خرائط قوقل" data-en-aria="Open directions in Google Maps">
+        <span class="map__one" data-for="shakireen"><!-- draw:map-shakireen --><svg viewBox="0 0 1000 742" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="park" d="M964 639L974 683L1025 674L1017 629L964 639ZM958 358L913 369L924 421L970 411L958 358ZM316 137L348 131L363 199L333 205L316 137ZM864 204L799 216L806 251L871 239L864 204ZM682 397L686 418L619 432L615 411L682 397ZM29 9L36 50L103 39L94 -5L29 9ZM610 235L610 236L611 238L614 253L620 283L622 294L621 294L587 301L585 289L579 260L576 245L576 243L575 242L610 235ZM171 382L163 342L105 353L114 394L171 382ZM531 122L524 89L580 77L587 111L531 122ZM75 206L69 173L166 155L172 187L171 187L75 206ZM256 373L252 372L250 369L249 366L250 364L253 361L293 353L295 366L256 373ZM344 356L346 353L347 350L346 346L345 344L341 343L301 351L304 363L344 356Z"/><path class="case" stroke-width="13" d="M827 753L924 743L934 742L980 737L1089 727L1139 721L1148 721L1196 716L1297 705L1353 700L1361 699L1461 688L1472 675L1465 630L1461 607L1456 581L1438 528L1434 503L1427 467L1426 413L1424 397L1410 304L1405 266L1398 213L1396 202L1369 53M370 204L330 213L322 214L310 217L246 229L241 230L195 239L187 241L117 255L81 262L73 264L72 264L-3 281M211 85L224 145L225 151L241 230M246 229L239 194L239 189L231 151L229 144L218 83M354 120L354 127L370 204L371 213L383 268L391 314L398 344L409 397M525 374L516 327L516 321L516 317L501 245L492 196L491 188L481 136L461 34M453 36L466 96L467 101L495 244L496 249L504 291L509 322L519 376M225 151L231 151L304 137L307 135L314 135L351 128L354 127L361 125L403 117L426 111L467 101M383 268L389 267L430 261L453 256L496 249M453 256L426 111M403 117L430 261M368 405L331 220M174 328L179 327L224 317L231 315L337 291M165 288L171 287L330 255M254 429L244 378L239 353L231 315M224 317L246 430M239 353L296 342L346 332M244 378L300 366L351 356M184 382L145 391L106 399L99 401L34 415L24 420M24 420L36 421L186 390M44 118L54 166L65 225L73 264M159 95L169 144L177 189L187 241M-54 18L-36 18L-18 16L24 7L99 -8L221 -32L296 -47L304 -48L376 -63L494 -86L547 -98M546 -104L357 -66L350 -64L302 -55L294 -54L255 -46L216 -38L181 -31L176 -30L98 -15L-35 12L-54 18M247 -285L262 -210L264 -203L272 -162L274 -156L294 -54L296 -47L302 -15L306 5L309 23L312 37L316 54L318 63M325 61L324 52L304 -48L302 -55L282 -158L281 -164L256 -288M-334 772L-214 747L-176 740L-134 731L-91 723L-16 708L26 699L66 691M74 734L33 742L-83 766M-251 565L-208 556L-134 542L-109 536L-82 531L30 507M-199 603L-100 583L-44 571L-2 563L39 555M-2 563L26 699M-91 487L-19 474L21 464M319 425L339 526L346 561L348 567L355 603L373 692L380 726L381 734L396 807M404 804L397 770L395 761L386 714L367 622L357 572L337 475L326 424M96 787L108 789L176 775L189 772L204 769L210 768L212 767L219 766L305 749L381 734M380 726L289 744L217 759L211 760L136 776L107 782L96 787M151 460L158 495L172 567L178 595L179 600L196 683L204 724L211 760L212 767M219 766L217 759L210 723L193 635L186 599L184 594L169 517L158 459M346 561L253 580L219 587L184 594L178 595M179 600L186 599L284 579L348 567M80 706L119 699L159 691L196 683M119 699L129 741L136 776M129 741L168 733L204 724M168 733L159 691L152 656L143 606L136 574L129 537L122 503M152 656L118 662L86 669L73 672M136 574L172 567M46 518L122 503L158 495M129 537L92 545L67 550L53 553M92 545L107 613L118 662M107 613L143 606M169 517L204 511L240 504L293 495M191 452L196 477L204 511L219 587M240 504L246 544L253 580M246 544L301 533L339 526M281 434L286 457L293 495L301 533M196 477L286 457M193 635L227 628L263 621L291 615L317 610L355 603M284 579L291 615M263 621L271 659L281 709L289 744M210 723L246 716L281 709L335 699L373 692M317 610L325 648L335 699M271 659L325 648M227 628L246 716M790 682L741 692L714 698L674 706L630 714L624 715L576 725L570 727L524 736L495 741L395 761M397 770L528 744L600 729L626 724L632 723L676 714L792 692M686 771L676 714L674 706L661 635M600 729L609 779M556 377L579 493L603 608L624 715L626 724M632 723L630 714L616 644L609 602L601 561L596 535L586 491L569 412L562 376M616 644L661 635L693 629L700 627L727 622M579 493L586 491L629 483L662 476L701 467L744 458M662 476L671 521L676 545L684 587L693 629M596 535L671 521L706 514L753 504M706 514L720 586L727 622L741 692M720 586L767 576M684 587L609 602M676 545L601 561M569 412L612 405L659 395L687 390L708 386L731 381M687 390L693 424L701 467M652 359L659 395M701 350L708 386M612 405L619 438L629 483M429 403L439 456L444 480L452 524L458 552L468 602L474 635L486 693L495 741M486 693L438 703L386 714M502 388L518 465L526 508L549 620L553 642L570 727M576 725L559 639L555 617L554 612L510 386M555 617L603 608M553 642L559 639M444 480L446 479L518 465M337 475L390 465L439 456M458 552L409 562L357 572M409 562L390 465M367 622L419 612L468 602M419 612L438 703M474 635L501 630L549 620M452 524L526 508M842 322L851 371L881 523L891 571L913 685L924 743M934 742L919 667L914 646L903 591L883 490L872 438L849 321M771 545L829 532L881 523M741 394L796 382L851 371M796 382L829 532M781 594L838 583L891 571M805 704L859 695L913 685M859 695L838 583M883 490L930 480L990 467L1026 460L1035 459L1084 448M903 591L950 581L1011 569L1054 560L1056 560L1105 550M1077 666L1031 675L969 687M914 646L959 636L1021 623M959 636L969 687L980 737M930 480L950 581M1012 340L968 350L905 363M968 350L981 415L990 467M981 415L919 428L872 438M919 428L905 363L894 311M481 136L523 129L533 127L594 115L600 114L675 99M573 11L583 63L585 71L586 80L594 115M505 25L514 78L515 84L523 129M583 63L514 78M492 196L602 174L609 172L686 156M686 149L609 165L607 165L601 167L491 188M601 167L602 174L611 223L614 237L626 297L626 299L627 304L637 352M501 245L568 232L611 223M516 321L586 307L622 301L626 299M398 344L404 343L509 322M391 314L398 312L504 291M719 282L882 247M881 243L801 261L796 261L753 271L718 278M693 143L726 136L769 127L774 126L855 111L859 110L1021 78M1019 75L944 89L939 90L889 99L884 101L773 122L769 122L725 131L691 138M801 261L774 126M769 127L796 261M773 122L763 72L754 27L744 -21M739 -21L769 122M889 99L860 -47M856 -45L866 5L874 50L884 101M855 111L881 243L882 247L893 301M897 301L874 187L866 150L859 110M909 -56L920 8L921 12L939 90M944 89L935 50L934 47L926 12L926 6L917 -43L914 -57M921 12L926 12L1004 -3L1011 -5L1053 -12L1059 -14L1078 -18L1101 -22L1126 -28L1167 -35L1174 -37M1169 -42L1077 -24L926 6L920 8M696 -13L724 127L725 131L726 136L753 271M754 27L866 5M763 72L874 50M935 50L1011 36M1010 34L934 47M866 150L1029 119M874 187L926 178L931 177L1037 158M926 178L948 291M950 290L941 239L940 233L938 215L931 177M941 239L1049 217M1048 213L940 233M396 37L386 -15L376 -63M574 2L563 -50L544 -154L542 -161L532 -207M526 -207L535 -159L536 -152L546 -104L547 -98L556 -50L567 3M315 174L239 189M71 210L76 209L177 189M241 69L230 15L221 -32M230 15L110 39L34 56M169 144L61 164M110 39L99 -8L98 -15M45 108L34 56L24 7M4 116L-18 16M619 438L693 424M159 255L165 288L174 328L184 382L186 390L196 439M938 215L1044 194M174 328L95 342M106 399L95 342L81 270M-1 286L74 272L81 270L119 262L159 255L164 253L323 223M307 135L315 174L316 180L322 214M323 223L331 220L371 213M330 213L314 135M466 96L411 108L359 119L354 120L229 144M229 144L224 145M323 223L330 255L337 291L346 332L351 356L361 405M501 630L524 736M700 627L714 698M-11 239L65 225M568 232L572 241L573 246L576 266L582 287L585 301L586 307M627 304L516 327M644 350L609 172L607 165M117 255L119 262M74 272L99 401M515 84L585 71M600 114L593 78L579 11M586 80L593 78M195 239L166 93M81 262L71 210L61 164L52 116M201 438L179 327L171 287L164 253M296 342L299 359L300 366M239 194L316 180M414 395L404 343L398 312L389 267L361 125L359 119"/><path class="case" stroke-width="16" d="M51 619L62 617M615 356L617 366M779 632L789 630M129 91L131 100M477 21L479 31M234 432L236 443"/><path class="case big" stroke-width="21" d="M1396 202L1381 206L1341 214L1337 215L1227 236L1222 237L1112 259L1107 259L1064 268L1059 269L1039 273L950 290L948 291L897 301L893 301L747 330L728 334L722 335L646 350L644 350L637 352L615 356L544 371L525 374L519 376L414 395L409 397L406 398L368 405L361 405L360 405L358 407L325 414L317 415L254 429L246 430L234 432L201 438L196 439L36 470M39 483L151 460L158 459L191 452L236 443L281 434L319 425L326 424L370 415L429 403L502 388L510 386L556 377L562 376L617 366L652 359L701 350L709 348L724 345L731 343L842 322L849 321L894 311L1003 290L1041 282L1051 280L1061 278L1109 268L1205 249L1259 239L1269 237L1389 213L1398 213M-44 129L-32 130L44 118L52 116L131 100L159 95L166 93L211 85L218 83L236 80L318 63L325 61L437 39L453 36L461 34L479 31L505 25L573 11L579 11L641 -2L654 -5L662 -7L696 -13L739 -21L744 -21L856 -45L860 -47L909 -56L914 -57L924 -59L971 -69L1054 -85L1156 -106L1203 -115L1269 -129L1275 -129L1308 -136L1311 -137L1331 -141M1330 -150L1309 -146L1273 -138L1095 -103L1021 -88L1013 -86L969 -78L937 -71L741 -31L701 -24L698 -23L697 -23L677 -19L672 -18L661 -15L653 -14L574 2L567 3L477 21L396 37L324 52L316 54L241 69L129 91L45 108L41 109L4 116L-34 123L-44 129"/><path class="case big" stroke-width="26" d="M185 -1950L224 -1820L274 -1650L283 -1621L288 -1604L290 -1597L341 -1421L391 -1245L397 -1232L402 -1215L406 -1199L432 -1111L439 -1079L457 -996L476 -905L477 -894L486 -851L523 -669L531 -625L568 -445L582 -372L583 -368L584 -360L586 -350L609 -229L611 -223L616 -200L620 -176L621 -169L642 -66L649 -30L653 -14L654 -5L675 99L686 149L686 156L711 279L719 318L722 335L724 345L731 381L744 458L753 504L767 576L779 632L790 682L792 692L793 695L798 721L805 758L806 760M816 759L815 756L805 704L801 688L789 630L781 594L771 545L741 394L734 356L731 343L728 334L719 282L718 278L693 143L691 138L664 3L662 -7L661 -15L644 -117L644 -119L644 -122L643 -124L633 -172L632 -178L627 -202L611 -281L599 -343L596 -353L595 -363L578 -448L571 -482L569 -491L566 -506L554 -569L523 -725L487 -898L479 -934L451 -1072L442 -1110L440 -1116L349 -1423L284 -1650L280 -1657L234 -1811L196 -1953"/><path class="case big" stroke-width="32" d="M-114 -193L-94 -113L-91 -96L-44 129L-10 305L-7 317L21 464L30 507L39 555L51 619L66 691L74 734L101 861L104 881L109 904L115 934L144 1076L145 1086L149 1103L160 1156L161 1161L164 1173L164 1176L165 1183L167 1191M-1842 912L-1837 896L-1833 886L-1822 876L-1792 861L-1761 853L-1759 852L-1735 845L-1727 843L-1670 827L-1596 801L-1553 788L-1478 765L-1397 741L-1386 737L-1365 731L-1329 721L-1196 680L-1124 659L-794 556L-716 531L-698 526L-685 522L-629 506L-524 473L-481 460L-440 447L-285 401L-242 388L-144 358L-51 330L-7 317L4 314M1 302L-10 305M176 1186L171 1172L169 1157L164 1133L153 1082L146 1042L138 1002L121 914L116 890L113 872L96 787L80 706L73 672L62 617L53 553L46 518L39 483L36 470L24 420L4 314L1 302L-1 286L-3 281L-4 273L-9 246L-11 239L-32 130L-34 123L-54 18L-65 -34L-79 -107L-97 -191L-99 -200"/><path class="road" stroke-width="9" d="M827 753L924 743L934 742L980 737L1089 727L1139 721L1148 721L1196 716L1297 705L1353 700L1361 699L1461 688L1472 675L1465 630L1461 607L1456 581L1438 528L1434 503L1427 467L1426 413L1424 397L1410 304L1405 266L1398 213L1396 202L1369 53M370 204L330 213L322 214L310 217L246 229L241 230L195 239L187 241L117 255L81 262L73 264L72 264L-3 281M211 85L224 145L225 151L241 230M246 229L239 194L239 189L231 151L229 144L218 83M354 120L354 127L370 204L371 213L383 268L391 314L398 344L409 397M525 374L516 327L516 321L516 317L501 245L492 196L491 188L481 136L461 34M453 36L466 96L467 101L495 244L496 249L504 291L509 322L519 376M225 151L231 151L304 137L307 135L314 135L351 128L354 127L361 125L403 117L426 111L467 101M383 268L389 267L430 261L453 256L496 249M453 256L426 111M403 117L430 261M368 405L331 220M174 328L179 327L224 317L231 315L337 291M165 288L171 287L330 255M254 429L244 378L239 353L231 315M224 317L246 430M239 353L296 342L346 332M244 378L300 366L351 356M184 382L145 391L106 399L99 401L34 415L24 420M24 420L36 421L186 390M44 118L54 166L65 225L73 264M159 95L169 144L177 189L187 241M-54 18L-36 18L-18 16L24 7L99 -8L221 -32L296 -47L304 -48L376 -63L494 -86L547 -98M546 -104L357 -66L350 -64L302 -55L294 -54L255 -46L216 -38L181 -31L176 -30L98 -15L-35 12L-54 18M247 -285L262 -210L264 -203L272 -162L274 -156L294 -54L296 -47L302 -15L306 5L309 23L312 37L316 54L318 63M325 61L324 52L304 -48L302 -55L282 -158L281 -164L256 -288M-334 772L-214 747L-176 740L-134 731L-91 723L-16 708L26 699L66 691M74 734L33 742L-83 766M-251 565L-208 556L-134 542L-109 536L-82 531L30 507M-199 603L-100 583L-44 571L-2 563L39 555M-2 563L26 699M-91 487L-19 474L21 464M319 425L339 526L346 561L348 567L355 603L373 692L380 726L381 734L396 807M404 804L397 770L395 761L386 714L367 622L357 572L337 475L326 424M96 787L108 789L176 775L189 772L204 769L210 768L212 767L219 766L305 749L381 734M380 726L289 744L217 759L211 760L136 776L107 782L96 787M151 460L158 495L172 567L178 595L179 600L196 683L204 724L211 760L212 767M219 766L217 759L210 723L193 635L186 599L184 594L169 517L158 459M346 561L253 580L219 587L184 594L178 595M179 600L186 599L284 579L348 567M80 706L119 699L159 691L196 683M119 699L129 741L136 776M129 741L168 733L204 724M168 733L159 691L152 656L143 606L136 574L129 537L122 503M152 656L118 662L86 669L73 672M136 574L172 567M46 518L122 503L158 495M129 537L92 545L67 550L53 553M92 545L107 613L118 662M107 613L143 606M169 517L204 511L240 504L293 495M191 452L196 477L204 511L219 587M240 504L246 544L253 580M246 544L301 533L339 526M281 434L286 457L293 495L301 533M196 477L286 457M193 635L227 628L263 621L291 615L317 610L355 603M284 579L291 615M263 621L271 659L281 709L289 744M210 723L246 716L281 709L335 699L373 692M317 610L325 648L335 699M271 659L325 648M227 628L246 716M790 682L741 692L714 698L674 706L630 714L624 715L576 725L570 727L524 736L495 741L395 761M397 770L528 744L600 729L626 724L632 723L676 714L792 692M686 771L676 714L674 706L661 635M600 729L609 779M556 377L579 493L603 608L624 715L626 724M632 723L630 714L616 644L609 602L601 561L596 535L586 491L569 412L562 376M616 644L661 635L693 629L700 627L727 622M579 493L586 491L629 483L662 476L701 467L744 458M662 476L671 521L676 545L684 587L693 629M596 535L671 521L706 514L753 504M706 514L720 586L727 622L741 692M720 586L767 576M684 587L609 602M676 545L601 561M569 412L612 405L659 395L687 390L708 386L731 381M687 390L693 424L701 467M652 359L659 395M701 350L708 386M612 405L619 438L629 483M429 403L439 456L444 480L452 524L458 552L468 602L474 635L486 693L495 741M486 693L438 703L386 714M502 388L518 465L526 508L549 620L553 642L570 727M576 725L559 639L555 617L554 612L510 386M555 617L603 608M553 642L559 639M444 480L446 479L518 465M337 475L390 465L439 456M458 552L409 562L357 572M409 562L390 465M367 622L419 612L468 602M419 612L438 703M474 635L501 630L549 620M452 524L526 508M842 322L851 371L881 523L891 571L913 685L924 743M934 742L919 667L914 646L903 591L883 490L872 438L849 321M771 545L829 532L881 523M741 394L796 382L851 371M796 382L829 532M781 594L838 583L891 571M805 704L859 695L913 685M859 695L838 583M883 490L930 480L990 467L1026 460L1035 459L1084 448M903 591L950 581L1011 569L1054 560L1056 560L1105 550M1077 666L1031 675L969 687M914 646L959 636L1021 623M959 636L969 687L980 737M930 480L950 581M1012 340L968 350L905 363M968 350L981 415L990 467M981 415L919 428L872 438M919 428L905 363L894 311M481 136L523 129L533 127L594 115L600 114L675 99M573 11L583 63L585 71L586 80L594 115M505 25L514 78L515 84L523 129M583 63L514 78M492 196L602 174L609 172L686 156M686 149L609 165L607 165L601 167L491 188M601 167L602 174L611 223L614 237L626 297L626 299L627 304L637 352M501 245L568 232L611 223M516 321L586 307L622 301L626 299M398 344L404 343L509 322M391 314L398 312L504 291M719 282L882 247M881 243L801 261L796 261L753 271L718 278M693 143L726 136L769 127L774 126L855 111L859 110L1021 78M1019 75L944 89L939 90L889 99L884 101L773 122L769 122L725 131L691 138M801 261L774 126M769 127L796 261M773 122L763 72L754 27L744 -21M739 -21L769 122M889 99L860 -47M856 -45L866 5L874 50L884 101M855 111L881 243L882 247L893 301M897 301L874 187L866 150L859 110M909 -56L920 8L921 12L939 90M944 89L935 50L934 47L926 12L926 6L917 -43L914 -57M921 12L926 12L1004 -3L1011 -5L1053 -12L1059 -14L1078 -18L1101 -22L1126 -28L1167 -35L1174 -37M1169 -42L1077 -24L926 6L920 8M696 -13L724 127L725 131L726 136L753 271M754 27L866 5M763 72L874 50M935 50L1011 36M1010 34L934 47M866 150L1029 119M874 187L926 178L931 177L1037 158M926 178L948 291M950 290L941 239L940 233L938 215L931 177M941 239L1049 217M1048 213L940 233M396 37L386 -15L376 -63M574 2L563 -50L544 -154L542 -161L532 -207M526 -207L535 -159L536 -152L546 -104L547 -98L556 -50L567 3M315 174L239 189M71 210L76 209L177 189M241 69L230 15L221 -32M230 15L110 39L34 56M169 144L61 164M110 39L99 -8L98 -15M45 108L34 56L24 7M4 116L-18 16M619 438L693 424M159 255L165 288L174 328L184 382L186 390L196 439M938 215L1044 194M174 328L95 342M106 399L95 342L81 270M-1 286L74 272L81 270L119 262L159 255L164 253L323 223M307 135L315 174L316 180L322 214M323 223L331 220L371 213M330 213L314 135M466 96L411 108L359 119L354 120L229 144M229 144L224 145M323 223L330 255L337 291L346 332L351 356L361 405M501 630L524 736M700 627L714 698M-11 239L65 225M568 232L572 241L573 246L576 266L582 287L585 301L586 307M627 304L516 327M644 350L609 172L607 165M117 255L119 262M74 272L99 401M515 84L585 71M600 114L593 78L579 11M586 80L593 78M195 239L166 93M81 262L71 210L61 164L52 116M201 438L179 327L171 287L164 253M296 342L299 359L300 366M239 194L316 180M414 395L404 343L398 312L389 267L361 125L359 119"/><path class="road" stroke-width="12" d="M51 619L62 617M615 356L617 366M779 632L789 630M129 91L131 100M477 21L479 31M234 432L236 443"/><path class="road big" stroke-width="17" d="M1396 202L1381 206L1341 214L1337 215L1227 236L1222 237L1112 259L1107 259L1064 268L1059 269L1039 273L950 290L948 291L897 301L893 301L747 330L728 334L722 335L646 350L644 350L637 352L615 356L544 371L525 374L519 376L414 395L409 397L406 398L368 405L361 405L360 405L358 407L325 414L317 415L254 429L246 430L234 432L201 438L196 439L36 470M39 483L151 460L158 459L191 452L236 443L281 434L319 425L326 424L370 415L429 403L502 388L510 386L556 377L562 376L617 366L652 359L701 350L709 348L724 345L731 343L842 322L849 321L894 311L1003 290L1041 282L1051 280L1061 278L1109 268L1205 249L1259 239L1269 237L1389 213L1398 213M-44 129L-32 130L44 118L52 116L131 100L159 95L166 93L211 85L218 83L236 80L318 63L325 61L437 39L453 36L461 34L479 31L505 25L573 11L579 11L641 -2L654 -5L662 -7L696 -13L739 -21L744 -21L856 -45L860 -47L909 -56L914 -57L924 -59L971 -69L1054 -85L1156 -106L1203 -115L1269 -129L1275 -129L1308 -136L1311 -137L1331 -141M1330 -150L1309 -146L1273 -138L1095 -103L1021 -88L1013 -86L969 -78L937 -71L741 -31L701 -24L698 -23L697 -23L677 -19L672 -18L661 -15L653 -14L574 2L567 3L477 21L396 37L324 52L316 54L241 69L129 91L45 108L41 109L4 116L-34 123L-44 129"/><path class="road big" stroke-width="22" d="M185 -1950L224 -1820L274 -1650L283 -1621L288 -1604L290 -1597L341 -1421L391 -1245L397 -1232L402 -1215L406 -1199L432 -1111L439 -1079L457 -996L476 -905L477 -894L486 -851L523 -669L531 -625L568 -445L582 -372L583 -368L584 -360L586 -350L609 -229L611 -223L616 -200L620 -176L621 -169L642 -66L649 -30L653 -14L654 -5L675 99L686 149L686 156L711 279L719 318L722 335L724 345L731 381L744 458L753 504L767 576L779 632L790 682L792 692L793 695L798 721L805 758L806 760M816 759L815 756L805 704L801 688L789 630L781 594L771 545L741 394L734 356L731 343L728 334L719 282L718 278L693 143L691 138L664 3L662 -7L661 -15L644 -117L644 -119L644 -122L643 -124L633 -172L632 -178L627 -202L611 -281L599 -343L596 -353L595 -363L578 -448L571 -482L569 -491L566 -506L554 -569L523 -725L487 -898L479 -934L451 -1072L442 -1110L440 -1116L349 -1423L284 -1650L280 -1657L234 -1811L196 -1953"/><path class="road big" stroke-width="28" d="M-114 -193L-94 -113L-91 -96L-44 129L-10 305L-7 317L21 464L30 507L39 555L51 619L66 691L74 734L101 861L104 881L109 904L115 934L144 1076L145 1086L149 1103L160 1156L161 1161L164 1173L164 1176L165 1183L167 1191M-1842 912L-1837 896L-1833 886L-1822 876L-1792 861L-1761 853L-1759 852L-1735 845L-1727 843L-1670 827L-1596 801L-1553 788L-1478 765L-1397 741L-1386 737L-1365 731L-1329 721L-1196 680L-1124 659L-794 556L-716 531L-698 526L-685 522L-629 506L-524 473L-481 460L-440 447L-285 401L-242 388L-144 358L-51 330L-7 317L4 314M1 302L-10 305M176 1186L171 1172L169 1157L164 1133L153 1082L146 1042L138 1002L121 914L116 890L113 872L96 787L80 706L73 672L62 617L53 553L46 518L39 483L36 470L24 420L4 314L1 302L-1 286L-3 281L-4 273L-9 246L-11 239L-32 130L-34 123L-54 18L-65 -34L-79 -107L-97 -191L-99 -200"/><text transform="translate(342 411) rotate(-12)" dy="6" data-en="Al-Shakireen St">شارع الشاكرين</text><text transform="translate(58 585) rotate(82)" dy="6" data-en="Prince Mitab Rd">طريق الأمير متعب</text><text transform="translate(733 350) rotate(77)" dy="6" data-en="Umm Al Qura St">شارع أم القرى</text><g class="pin" transform="translate(499 372)"><ellipse rx="17" ry="6"/><path d="M0 0C-9 -20 -34 -34 -34 -62A34 34 0 0 1 34 -62C34 -34 9 -20 0 0Z"/><text y="-52" text-anchor="middle">٢١</text></g></svg><!-- /draw:map-shakireen --></span>
+        <span class="map__one" data-for="fayha"><!-- draw:map-fayha --><svg viewBox="0 0 1000 742" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="park" d="M927 422L924 425L920 429L916 436L916 442L961 452L962 451L927 422Z"/><path class="case" stroke-width="13" d="M-201 625L-166 641L-102 672L-67 689L-32 706L38 740L42 742L56 749L64 753L109 775L181 809L252 843L324 878L396 913L404 917L457 943L468 948L539 982L609 1015L681 1049L752 1080L781 1091M42 742L8 812L-26 883L-60 953L-94 1024L-111 1058L-128 1094L-149 1138L-162 1165L-173 1188L-175 1191L-186 1215L-197 1238M616 -54L654 -22L691 8L828 120L860 146L934 206M841 -117L841 -73L837 72L837 96L828 120M691 8L702 -39L706 -58L716 -102M930 513L931 505M702 462L705 452M504 416L508 408M377 388L385 379M-349 -729L-339 -706L-335 -697L-243 -535L-230 -513L-25 -146L26 -55L39 -24L49 8L54 36L51 72L36 131L9 253L16 267M702 -39L792 35L837 72M797 -83L795 -38L792 35M924 233L963 260L1068 335M1199 186L1156 182L974 167M971 173L1031 178L1111 186L1156 189L1200 194M963 260L991 226L1031 178M991 226L1009 241L1074 292M486 401L519 259L540 171L543 157L546 147L552 134L565 118L603 72M597 67L559 114L554 120L547 131L541 142L538 152L537 154L536 159L534 170L525 208L479 400M565 118L559 114L531 91L455 28M494 -17L455 28L428 61L422 67L416 73L401 85L388 93L375 97L354 99L324 101L298 98L284 95M452 -51L392 22L381 34L369 43L360 48L346 51L329 53L314 49L295 45L192 20M418 -79L379 -33L357 -6L349 1L341 4L334 6L325 6L292 -2L250 -12L202 -23L159 -34L126 -41L119 -42L77 -27M202 -23L192 20L189 38L171 118L169 123L161 160L156 181L135 270M537 154L496 143L421 130L394 129L372 128L341 129L311 132L290 136L279 138L275 139L266 139L250 136L171 118L126 108L82 98M295 45L291 61L284 95L275 139M291 61L189 38M159 -34L126 108M81 103L124 113L169 123L259 145L269 145L284 143L313 137L343 135L374 133L396 133L422 135L443 139L448 139L494 148L536 159M531 91L517 104L509 112L504 120L501 124L499 129L496 143L494 148L483 196L483 198L471 248L450 341L437 391M450 341L405 331L361 321L319 312L278 302L222 290L178 279L135 270L91 260L45 249M422 67L451 88L501 124M401 85L451 88M405 331L426 238L439 182L448 139M361 321L393 174M319 312L329 268L339 224L347 171M222 290L232 248L242 204L247 179M242 204L339 224M232 248L329 268M278 302L264 351M178 279L201 168M91 260L124 113M1180 508L1077 484L1031 472L976 460L861 434M812 243L797 309L774 416M797 309L836 341L874 374L956 443L976 460M849 487L861 434L874 374M1009 379L956 443M804 476L816 425L836 341M816 425L774 416L729 405L686 396L656 389L631 383L597 388L538 373M729 405L759 276L774 212M759 276L721 246L629 173L596 146M639 102L599 142L596 146L591 153L589 157L584 171L562 268L551 315L538 373L529 412M562 268L519 259M551 315L594 326L696 351M686 396L696 351L707 307L721 246M707 307L604 286M594 326L604 286L629 173M656 389L644 438M969 666L1044 702L1079 718L1114 734M949 709L989 727L1023 744L1058 760L1094 777M439 182L393 174L347 171L247 179L201 168L161 160M604 447L652 469L700 480L786 500L802 504L827 510L871 519L907 528L956 541L973 546L1009 553L1020 557L1051 562L1075 567L1085 570L1125 579M36 293L45 249M45 249L58 197L64 168L81 103L82 98L89 74L89 51L89 30L89 29L87 8L82 -16L77 -27L71 -48L54 -82L44 -98L27 -128L18 -145L11 -156L-14 -199L-24 -218L-32 -232L-77 -313L-123 -394L-146 -434L-168 -473L-184 -502L-239 -602L-264 -644L-284 -684L-301 -715L-306 -722L-313 -733M1132 550L1116 548L1065 535L1039 529L931 505L898 498L849 487L804 476L742 461L705 452L644 438L608 430L549 416L529 412L508 408L486 401L479 400L437 391L426 388L385 379L264 351L171 329L144 323L35 301L36 293M989 727L955 796M820 192L860 146"/><path class="case" stroke-width="18" d="M717 125L706 142"/><path class="case big" stroke-width="21" d="M775 1065L791 1026L811 987L831 948L847 915L882 843L899 810L915 778L949 709L969 666L1020 557L1025 546M903 263L913 246L924 233L943 210L959 191L969 176L971 173L974 167L981 143L988 114L989 85L991 33L991 18L991 5L991 -45L993 -86L994 -259L999 -269L1011 -267M-391 -781L-349 -729L-336 -721L-333 -718L-330 -711L-325 -703L-221 -517L-106 -310L-16 -151L38 -56L39 -55L55 -20L63 23L63 63L51 123L16 267L5 316L3 325M17 328L19 320L56 167L73 94L76 73L78 61L79 42L79 30L79 21L74 -5L64 -36L51 -63L49 -67L34 -93L-33 -213L-92 -317L-201 -509L-305 -698L-311 -710L-315 -718L-317 -722L-319 -727L-313 -733L-309 -737L-301 -743L-291 -746M988 -311L981 -307L981 -288L981 -91L981 -85L979 -41L973 133L966 162L951 184L934 206L893 255M608 430L605 440M1014 543L1009 553L973 629L958 660L801 981L764 1059"/><path class="case big" stroke-width="26" d="M104 340L486 421L604 447L626 452L669 463L898 518L1014 543L1025 546L1113 568L1141 575L1177 583L1190 580L1200 592L1206 595L1211 597L1220 601L1226 603L1230 604L1252 609L1344 631L1413 647L1644 702L1651 703L1668 708L1689 712L1739 730L1801 765L1810 773L1817 796M1152 397L1139 387L1106 377L1059 357L1057 357L1056 357L1015 336L970 310L944 294L903 263L893 255L820 192L801 175L594 4L582 -5L576 -11L566 -17L553 -29L541 -39L382 -167L341 -212L320 -239L286 -301L266 -335L238 -386L192 -468L181 -489L159 -528L158 -535L159 -544L164 -553L171 -561L179 -566L189 -570L200 -569L237 -557L384 -506L438 -479L489 -459L573 -438L693 -411L704 -409L740 -401M585 14L594 4M-560 216L-524 222L-504 225L-489 228L-461 233L-447 236L-422 242L-385 249L-356 255L-332 260L-322 262L-294 267L-259 275L-166 292L-152 295L-93 306L-71 310L3 325L17 328L63 335L104 340M-391 -781L-291 -746L-210 -715L-111 -678L-3 -640L23 -622L51 -598L90 -560L113 -525L139 -478L160 -441L204 -364L247 -287L253 -277L279 -231L292 -208L299 -196L311 -179L344 -142L353 -134L364 -123L418 -79L452 -51L494 -17L558 35L597 67L603 72L639 102L774 212L812 243L906 320L930 335L969 360L1009 379L1011 380L1029 388L1046 397L1050 398L1062 402L1068 404L1091 412L1121 425L1144 425M558 35L564 26M1821 753L1806 755L1742 722L1736 719L1691 703L1654 695L1644 693L1558 672L1232 595L1226 593L1217 588L1203 582L1190 580L1176 572L1114 557L930 513L902 507L702 462L671 454L605 440L584 435L504 416L377 388L206 351L151 338L93 329L19 320M19 320L5 316L-320 252L-484 218L-487 217L-534 207L-558 200M954 338L997 364L1046 386L1070 398L1144 425L1179 433M1171 401L1152 397L1123 389L1083 374L1043 357L1001 337L954 310"/><path class="case big" stroke-width="32" d="M-1151 323L-1106 302L-1045 282L-1005 276L-981 275L-946 279L-921 285L-894 295L-851 313L-669 398L-609 431L-588 438L-533 463L-510 473L-222 607L-198 619L671 1033L760 1072L897 1141M901 1134L762 1068L672 1022L631 1002L559 968L523 950L416 899L345 861L271 829L209 799L199 794L128 759L57 725L-12 691L-16 689L-89 655L-159 622L-231 587L-266 570L-304 552L-378 520L-450 487L-525 453L-586 424L-607 415L-649 394L-706 368L-839 308L-886 287L-925 273L-953 269L-1055 254L-1116 247L-1153 243L-1159 242L-1174 238M1044 365L1003 344L978 329L954 310L792 182L717 125L624 44L585 14L540 -23L475 -76L374 -159L331 -204L306 -244L208 -417L180 -468L160 -501L91 -621L51 -693L27 -738L1 -784L-103 -971L-250 -1232L-402 -1506L-457 -1601M-976 -2761L-972 -2691L-965 -2549L-964 -2536L-963 -2503L-953 -2457L-944 -2437L-936 -2418L-809 -2190L-754 -2094L-725 -2042L-701 -1996L-636 -1885L-570 -1756L-504 -1646L-479 -1601L-468 -1577L-398 -1452L-269 -1223L-123 -961L-59 -847L24 -702L66 -630L101 -561L123 -528L189 -408L211 -369L282 -242L302 -207L325 -175L358 -140L564 26L706 142L917 314L954 338L1007 357L1039 373"/><path class="road" stroke-width="9" d="M-201 625L-166 641L-102 672L-67 689L-32 706L38 740L42 742L56 749L64 753L109 775L181 809L252 843L324 878L396 913L404 917L457 943L468 948L539 982L609 1015L681 1049L752 1080L781 1091M42 742L8 812L-26 883L-60 953L-94 1024L-111 1058L-128 1094L-149 1138L-162 1165L-173 1188L-175 1191L-186 1215L-197 1238M616 -54L654 -22L691 8L828 120L860 146L934 206M841 -117L841 -73L837 72L837 96L828 120M691 8L702 -39L706 -58L716 -102M930 513L931 505M702 462L705 452M504 416L508 408M377 388L385 379M-349 -729L-339 -706L-335 -697L-243 -535L-230 -513L-25 -146L26 -55L39 -24L49 8L54 36L51 72L36 131L9 253L16 267M702 -39L792 35L837 72M797 -83L795 -38L792 35M924 233L963 260L1068 335M1199 186L1156 182L974 167M971 173L1031 178L1111 186L1156 189L1200 194M963 260L991 226L1031 178M991 226L1009 241L1074 292M486 401L519 259L540 171L543 157L546 147L552 134L565 118L603 72M597 67L559 114L554 120L547 131L541 142L538 152L537 154L536 159L534 170L525 208L479 400M565 118L559 114L531 91L455 28M494 -17L455 28L428 61L422 67L416 73L401 85L388 93L375 97L354 99L324 101L298 98L284 95M452 -51L392 22L381 34L369 43L360 48L346 51L329 53L314 49L295 45L192 20M418 -79L379 -33L357 -6L349 1L341 4L334 6L325 6L292 -2L250 -12L202 -23L159 -34L126 -41L119 -42L77 -27M202 -23L192 20L189 38L171 118L169 123L161 160L156 181L135 270M537 154L496 143L421 130L394 129L372 128L341 129L311 132L290 136L279 138L275 139L266 139L250 136L171 118L126 108L82 98M295 45L291 61L284 95L275 139M291 61L189 38M159 -34L126 108M81 103L124 113L169 123L259 145L269 145L284 143L313 137L343 135L374 133L396 133L422 135L443 139L448 139L494 148L536 159M531 91L517 104L509 112L504 120L501 124L499 129L496 143L494 148L483 196L483 198L471 248L450 341L437 391M450 341L405 331L361 321L319 312L278 302L222 290L178 279L135 270L91 260L45 249M422 67L451 88L501 124M401 85L451 88M405 331L426 238L439 182L448 139M361 321L393 174M319 312L329 268L339 224L347 171M222 290L232 248L242 204L247 179M242 204L339 224M232 248L329 268M278 302L264 351M178 279L201 168M91 260L124 113M1180 508L1077 484L1031 472L976 460L861 434M812 243L797 309L774 416M797 309L836 341L874 374L956 443L976 460M849 487L861 434L874 374M1009 379L956 443M804 476L816 425L836 341M816 425L774 416L729 405L686 396L656 389L631 383L597 388L538 373M729 405L759 276L774 212M759 276L721 246L629 173L596 146M639 102L599 142L596 146L591 153L589 157L584 171L562 268L551 315L538 373L529 412M562 268L519 259M551 315L594 326L696 351M686 396L696 351L707 307L721 246M707 307L604 286M594 326L604 286L629 173M656 389L644 438M969 666L1044 702L1079 718L1114 734M949 709L989 727L1023 744L1058 760L1094 777M439 182L393 174L347 171L247 179L201 168L161 160M604 447L652 469L700 480L786 500L802 504L827 510L871 519L907 528L956 541L973 546L1009 553L1020 557L1051 562L1075 567L1085 570L1125 579M36 293L45 249M45 249L58 197L64 168L81 103L82 98L89 74L89 51L89 30L89 29L87 8L82 -16L77 -27L71 -48L54 -82L44 -98L27 -128L18 -145L11 -156L-14 -199L-24 -218L-32 -232L-77 -313L-123 -394L-146 -434L-168 -473L-184 -502L-239 -602L-264 -644L-284 -684L-301 -715L-306 -722L-313 -733M1132 550L1116 548L1065 535L1039 529L931 505L898 498L849 487L804 476L742 461L705 452L644 438L608 430L549 416L529 412L508 408L486 401L479 400L437 391L426 388L385 379L264 351L171 329L144 323L35 301L36 293M989 727L955 796M820 192L860 146"/><path class="road" stroke-width="14" d="M717 125L706 142"/><path class="road big" stroke-width="17" d="M775 1065L791 1026L811 987L831 948L847 915L882 843L899 810L915 778L949 709L969 666L1020 557L1025 546M903 263L913 246L924 233L943 210L959 191L969 176L971 173L974 167L981 143L988 114L989 85L991 33L991 18L991 5L991 -45L993 -86L994 -259L999 -269L1011 -267M-391 -781L-349 -729L-336 -721L-333 -718L-330 -711L-325 -703L-221 -517L-106 -310L-16 -151L38 -56L39 -55L55 -20L63 23L63 63L51 123L16 267L5 316L3 325M17 328L19 320L56 167L73 94L76 73L78 61L79 42L79 30L79 21L74 -5L64 -36L51 -63L49 -67L34 -93L-33 -213L-92 -317L-201 -509L-305 -698L-311 -710L-315 -718L-317 -722L-319 -727L-313 -733L-309 -737L-301 -743L-291 -746M988 -311L981 -307L981 -288L981 -91L981 -85L979 -41L973 133L966 162L951 184L934 206L893 255M608 430L605 440M1014 543L1009 553L973 629L958 660L801 981L764 1059"/><path class="road big" stroke-width="22" d="M104 340L486 421L604 447L626 452L669 463L898 518L1014 543L1025 546L1113 568L1141 575L1177 583L1190 580L1200 592L1206 595L1211 597L1220 601L1226 603L1230 604L1252 609L1344 631L1413 647L1644 702L1651 703L1668 708L1689 712L1739 730L1801 765L1810 773L1817 796M1152 397L1139 387L1106 377L1059 357L1057 357L1056 357L1015 336L970 310L944 294L903 263L893 255L820 192L801 175L594 4L582 -5L576 -11L566 -17L553 -29L541 -39L382 -167L341 -212L320 -239L286 -301L266 -335L238 -386L192 -468L181 -489L159 -528L158 -535L159 -544L164 -553L171 -561L179 -566L189 -570L200 -569L237 -557L384 -506L438 -479L489 -459L573 -438L693 -411L704 -409L740 -401M585 14L594 4M-560 216L-524 222L-504 225L-489 228L-461 233L-447 236L-422 242L-385 249L-356 255L-332 260L-322 262L-294 267L-259 275L-166 292L-152 295L-93 306L-71 310L3 325L17 328L63 335L104 340M-391 -781L-291 -746L-210 -715L-111 -678L-3 -640L23 -622L51 -598L90 -560L113 -525L139 -478L160 -441L204 -364L247 -287L253 -277L279 -231L292 -208L299 -196L311 -179L344 -142L353 -134L364 -123L418 -79L452 -51L494 -17L558 35L597 67L603 72L639 102L774 212L812 243L906 320L930 335L969 360L1009 379L1011 380L1029 388L1046 397L1050 398L1062 402L1068 404L1091 412L1121 425L1144 425M558 35L564 26M1821 753L1806 755L1742 722L1736 719L1691 703L1654 695L1644 693L1558 672L1232 595L1226 593L1217 588L1203 582L1190 580L1176 572L1114 557L930 513L902 507L702 462L671 454L605 440L584 435L504 416L377 388L206 351L151 338L93 329L19 320M19 320L5 316L-320 252L-484 218L-487 217L-534 207L-558 200M954 338L997 364L1046 386L1070 398L1144 425L1179 433M1171 401L1152 397L1123 389L1083 374L1043 357L1001 337L954 310"/><path class="road big" stroke-width="28" d="M-1151 323L-1106 302L-1045 282L-1005 276L-981 275L-946 279L-921 285L-894 295L-851 313L-669 398L-609 431L-588 438L-533 463L-510 473L-222 607L-198 619L671 1033L760 1072L897 1141M901 1134L762 1068L672 1022L631 1002L559 968L523 950L416 899L345 861L271 829L209 799L199 794L128 759L57 725L-12 691L-16 689L-89 655L-159 622L-231 587L-266 570L-304 552L-378 520L-450 487L-525 453L-586 424L-607 415L-649 394L-706 368L-839 308L-886 287L-925 273L-953 269L-1055 254L-1116 247L-1153 243L-1159 242L-1174 238M1044 365L1003 344L978 329L954 310L792 182L717 125L624 44L585 14L540 -23L475 -76L374 -159L331 -204L306 -244L208 -417L180 -468L160 -501L91 -621L51 -693L27 -738L1 -784L-103 -971L-250 -1232L-402 -1506L-457 -1601M-976 -2761L-972 -2691L-965 -2549L-964 -2536L-963 -2503L-953 -2457L-944 -2437L-936 -2418L-809 -2190L-754 -2094L-725 -2042L-701 -1996L-636 -1885L-570 -1756L-504 -1646L-479 -1601L-468 -1577L-398 -1452L-269 -1223L-123 -961L-59 -847L24 -702L66 -630L101 -561L123 -528L189 -408L211 -369L282 -242L302 -207L325 -175L358 -140L564 26L706 142L917 314L954 338L1007 357L1039 373"/><text transform="translate(179 345) rotate(13)" dy="6" data-en="Bakhashab St">شارع باخشب</text><text transform="translate(537 157) rotate(-79)" dy="6" data-en="Zaynab Bint Abi Salamah">زينب بنت أبي سلمة</text><text transform="translate(755 154) rotate(37)" dy="6" data-en="Abdullah Sulaiman St">شارع عبدالله سليمان</text><g class="pin" transform="translate(501 370)"><ellipse rx="17" ry="6"/><path d="M0 0C-9 -20 -34 -34 -34 -62A34 34 0 0 1 34 -62C34 -34 9 -20 0 0Z"/><text y="-52" text-anchor="middle">٢١</text></g></svg><!-- /draw:map-fayha --></span>
+        <span class="map__go" data-en="Open directions">افتح الاتجاهات</span>
+        <small class="map__c" data-en="Map data © OpenStreetMap">بيانات الخريطة © OpenStreetMap</small>
+      </a>
     </div>
   </section>
 </main>
 
 <footer class="foot">
   <div class="wrap foot__in">
-    <span class="brand__n" data-en="Moos 21 Barber">حلاق موس ٢١</span>
-    <span data-en="Al-Shakireen branch, Jeddah">فرع الشاكرين، جدة</span>
+    <a class="brand" href="#main" aria-label="حلاق موس ٢١" data-en-aria="Moos 21 Barber"><svg viewBox="0 0 430 220" aria-hidden="true"><use href="#bladeBody" fill="#FFC91F"/><use href="#bladeSlot" fill="#1B1B1A"/></svg><span class="brand__n" data-en="Moos 21 Barber">حلاق موس ٢١</span></a>
+    <span data-en="Two branches in Jeddah: Al-Shakireen and Al-Fayha">فرعين في جدة: الشاكرين والفيحاء</span>
     <span class="credit" data-en='Developed by <a href="https://mamar.site" target="_blank" rel="noopener">Mamar</a>'>تطوير <a href="https://mamar.site" target="_blank" rel="noopener">ممر</a></span>
   </div>
 </footer>
 
-<nav class="dock" aria-label="تواصل سريع" data-en-aria="Quick contact">
-  <a href="https://wa.me/966594143236" target="_blank" rel="noopener" class="dock__m" data-en="WhatsApp">واتساب</a>
-  <a href="tel:+966594143236" data-en="Call">اتصال</a>
-  <a href="https://www.google.com/maps/dir/?api=1&destination=21.574836,39.2164841&destination_place_id=ChIJ4UsWGdXRwxUR1yqrk2xDfiE" target="_blank" rel="noopener" data-en="Directions">الاتجاهات</a>
-</nav>
-
-<script src="assets/js/hair.js?v=1"></script>
-<script src="assets/js/main.js?v=1"></script>
+<script src="assets/js/branches.js?v=2"></script>
+<script src="assets/js/hair.js?v=2"></script>
+<script src="assets/js/main.js?v=3"></script>
 </body>
 </html>
